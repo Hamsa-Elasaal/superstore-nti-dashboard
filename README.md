@@ -40,7 +40,7 @@ What this repository publishes is the page and its aggregates. No customer name,
 
 ## Source
 
-The table is the widely used Superstore sample dataset, with fictional customers and products, and it is the same data behind many public retail analytics exercises. The file carries no licence statement and no provenance note, so nothing here is presented as a real retailer's result, and the page says so in its notes.
+The table is the widely used Superstore sample dataset, with fictional customers and products, and it is the same data behind many public retail analytics exercises. What is her own work is everything after the raw file: her workbook holds the orders and returns tables, and her SQL file builds the cleaned tables and the queries behind this report's figures. The raw file carries no licence statement, so nothing here is presented as a real retailer's result, and the page says so in its notes.
 
 ## Tools
 
