@@ -42,6 +42,10 @@ What this repository publishes is the page and its aggregates. No customer name,
 
 The table is the widely used Superstore sample dataset, with fictional customers and products, and it is the same data behind many public retail analytics exercises. What is her own work is everything after the raw file: her workbook holds the orders and returns tables, and her SQL file builds the cleaned tables and the queries behind this report's figures. The raw file carries no licence statement, so nothing here is presented as a real retailer's result, and the page says so in its notes.
 
+## The queries
+
+The queries behind this report's figures are mine, and they are in `queries.sql`: the cleaned orders and returns tables they run on, then the aggregation behind each dashboard page. They are written in T-SQL for SQL Server.
+
 ## Tools
 
 Power BI Desktop for the model, the measures and the five report pages (Home, Executive Overview, Strategic Performance, Sales and Customer Insights, Product and Profitability Deep Dive). The web adaptation is HTML, CSS and vanilla JavaScript, one file with no external requests, so it works offline and loads nothing from a third party.
@@ -56,5 +60,6 @@ Power BI Desktop for the model, the measures and the five report pages (Home, Ex
 
 - `index.html` the interactive page
 - `README.md` this file
+- `queries.sql` the SQL queries behind the report's figures
 - `nti-overview.jpg` the original Executive Overview page, exported from Power BI
 - `nti-strategic-2015.jpg` the Strategic Performance page with 2015 selected, exported from Power BI
